@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kejutan Ulang Tahun!</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="loading-screen">
+        <div class="container">
+            <h1>BIRTHDAY GIFT</h1>
+            <p class="status"> PREPARING SURPRISE...</p>
+            
+            <div class="progress-bar-container">
+                <div class="progress-bar-inner" id="progress-bar"></div>
+                <span id="progress-text">0%</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="birthday-content" class="hidden">
+        
+        <div class="game-console">
+            
+            <div class="console-header">
+                <div><span class="power-light"></span> POWER</div>
+                <div>DESSY THE GAMER</div>
+            </div>
+
+            <div class="screen">
+                <div class="screen-content">
+                    <h2 id="screen-title">Happy Birthday!</h2>
+                    <p id="screen-subtitle">Press Start Button</p>
+                </div>
+                <div class="screen-footer">
+                    <div>DOT MATRIX WITH STEREO SOUND</div>
+                    <div><span class="battery-light"></span> BATTERY</div>
+                </div>
+            </div>
+
+            <div class="controls">
+                
+                <div class="menu-buttons">
+                    <a href="message.html" class="menu-btn btn-pink">MESSAGE</a>
+                    <a href="music.html" class="menu-btn btn-purple">MUSIC</a>
+                </div>
+
+                <div class="menu-buttons">
+                    <a href="gallery.html" class="menu-btn btn-blue">GALLERY</a>
+                    <a href="puzzle.html" class="menu-btn btn-green">PUZZLE</a>
+                </div>
+
+                <div class="d-pad">
+                    <div class="d-pad-btn up"></div>
+                    <div class="d-pad-btn left"></div>
+                    <div class="d-pad-btn center"></div>
+                    <div class="d-pad-btn right"></div>
+                    <div class="d-pad-btn down"></div>
+                </div>
+
+                <div class="action-buttons">
+                    <div class="btn-ab">B</div>
+                    <div class="btn-ab">A</div>
+                </div>
+
+                <div class="option-buttons">
+                    <button id="select-btn" class="btn-option">SELECT</button>
+                    <button id="start-btn" class="btn-option">START</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
