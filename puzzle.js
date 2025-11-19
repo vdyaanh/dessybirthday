@@ -1,5 +1,5 @@
 // --- PENGATURAN GAME ---
-const imgSrc = 'desy1.JPEG'; // <-- GANTI GAMBAR ANDA DI SINI
+const imgSrc = 'desy1.jpeg'; // <-- GANTI GAMBAR ANDA DI SINI
 const GRID_SIZE = 3; // 3x3 puzzle
 const PIECE_SIZE = 90; // 90px per kotak
 // --- END PENGATURAN ---
@@ -126,4 +126,5 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Mulai game
     initGame();
+
 });
